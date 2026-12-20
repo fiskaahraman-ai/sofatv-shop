@@ -26,7 +26,7 @@
 - Prices (owner, Dec 18 2026): 1 screen 3m $35 / 6m $49 / 12m $69; 2 screens $63 / $88.20 / $124.20; 3 screens $105 / $147 / $207. Lowest monthly price **$5.75**. Facts: **40,000+ channels**, 200,000+ VOD, 4K/FHD, EPG, Xtream Codes + M3U, 99.9% uptime, 24/7 WhatsApp, free trial on request, 5-day refund window, USA/Canada/Europe.
 - Owner's SEO decisions for this site (Dec 18 2026):
   - URLs: core pages fixed and short (/pricing/, /channels/, /features/, /devices/, /free-trial/, /faq/, /about/, /contact/, /reseller/, /support/, /setup/ + the policy pages). Device guides: **/setup/iptv-<device>/** (approved). Blog: /blog/<slug>/ with the focus keyword in the slug.
-  - The HOME page owns the brand: "Sofa TV" and "Sofa IPTV" in the home title, H1 and meta, and the FIRST H2 of the home page contains "Sofa IPTV". The home focus keyword stays "family iptv subscription".
+  - The HOME page owns the brand. Owner, Dec 18 2026 (later the same day): the brand appears ONCE in every title and H1 (no "Sofa TV and Sofa IPTV"); "Sofa IPTV" only in schema alternateName, one FAQ question, one natural /about/ sentence, alt text and natural sentences (the first home H2 may keep it naturally); never "also searched as / known as / called / written / typed". The home focus keyword stays "family iptv subscription".
   - **/about/ has NO focus keyword** (row with `-` in keyword-map.md): remove "sofa tv iptv" from /about/. seo-review does not flag /about/ and /contact/.
   - **Indexed:** every core page, **/blog/** (hub of the 3 articles, with its own focus keyword), **/contact/**, **/faq/** (its own focus keyword, one that does not take /support/'s "iptv not working"). **Noindex + out of the sitemap: ONLY the policy pages** (terms, privacy, refund, dmca). Update keyword-map.md and internal-links.md to match (/blog/ and /faq/ need rows and >= 3 contextual inbound links each).
   - /channels/: GENERAL categories only (sports, movies, series, kids, news, international), **no channel names and no channel logos**.
@@ -44,3 +44,16 @@
 - Hero photo: Unsplash "father and son watching television with popcorn" (ID 1ZhUQ4RiaKU), reserved in hero-used.md. Poster strip: 8 generic Unsplash movie-night photos (never film posters), IDs in assets/source names reel1..8 = CtV2fhyHj6I, 2DA9WH_7hB0, UH-xs-FizTk, _M6fkUzJoKM, 439WmdedHVA, B7FUVavJyfk, HHsq_3FF2W4, LVhojeDRUPs.
 - Performance: no viewport prefetching (Link wrapper), hero q74 WebP with `fetchpriority="high"`; mobile Lighthouse home LCP about 2.3 s (limit 2.5 s), so keep extra weight off the first screen.
 - Known gaps: no player-screenshot strip or lightbox (images\tv is empty and /channels/ must show no channel names or logos); prices of 1 and 24 months do not exist.
+
+## Marketing DNA (MARKETING-DNA.md, main session, Dec 18 2026; follow it everywhere: SEO decides WHERE, the DNA decides HOW)
+- **Audience:** Families with several screens at home, searching in the evening when the cable bill rises or the remote fight starts again
+- **Promise:** One subscription covers the whole household's screens, from $5.75 a month (proof: 1/2/3-screen plans, $69 / $124.20 / $207 a year)
+- **Enemy:** The cable bill that charges per box and per room, and juggling several streaming apps
+- **Levers:** Unity (the family sofa), simplicity (one plan per household size), anchoring (per month with the 12-month total beside it)
+- **Framework:** StoryBrand (the family as hero, Sofa TV as guide); jobs-to-be-done secondary
+- **Voice:** Warm family helper: sentences under 18 words, everyday words (living room, kids, evening, screens), no unexplained jargon, never "ultimate / unleash / cutting-edge". "Count the screens that play at the same time, not the TVs in the house." "If the kids' tablet and the living-room TV run together, that is two screens."
+- **Offer framing:** Family / multi-screen bundle, annual value per month
+- **Signature element:** Household plan chooser: "Which plan fits your household?" (who watches, how many screens at once → one plan), on home and pricing
+- **CTA style:** Warm and helpful: "Pick your household's plan", "Try it free on WhatsApp first"; one primary CTA per section
+- **Snippet flavour:** Household + price-led ("Family IPTV Subscription … from $5.75/mo", "for 1 to 3 screens")
+- **Visual mood:** Cosy warm: cream, terracotta, olive, Fraunces + Manrope, family-on-the-sofa photo

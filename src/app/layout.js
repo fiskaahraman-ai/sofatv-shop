@@ -6,7 +6,8 @@ import { site } from '@/config/site';
 import './globals.css';
 
 const display = Fraunces({ subsets: ['latin'], display: 'swap', variable: '--font-display' });
-const body = Manrope({ subsets: ['latin'], display: 'swap', variable: '--font-body' });
+// preload only the font of the H1; the body font loads normally (adjustFontFallback keeps swaps free of layout shift)
+const body = Manrope({ subsets: ['latin'], display: 'swap', preload: false, variable: '--font-body' });
 
 export const metadata = {
   metadataBase: new URL(site.url),

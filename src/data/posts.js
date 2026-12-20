@@ -2,7 +2,7 @@
 export const posts = [
   {
     slug: 'iptv-buffering-at-night',
-    title: 'Sofa TV: IPTV Buffering at Night, Causes and Fixes',
+    title: 'Sofa TV | Why IPTV Buffering at Night Happens, and a Test',
     h1: 'IPTV buffering at night: why a stream that works at noon stalls at 8 pm',
     description: 'Sofa TV explains IPTV buffering at night: a pattern-by-pattern test, a Mbps-per-screen table and the details to send support, with no VPN pitch.',
     published: '2026-12-18',
@@ -88,7 +88,7 @@ export const posts = [
 
   {
     slug: 'iptv-vs-cable-cost',
-    title: 'Sofa TV: IPTV vs Cable Cost, Worked Out Per Month',
+    title: 'Sofa TV | IPTV vs Cable Cost, Worked Out Per Month',
     h1: 'IPTV vs cable cost: work out your own bill, then compare it per month',
     description: 'Sofa TV compares IPTV vs cable cost with a worksheet for your own bill, then our real prices from $5.75 a month, with a note on Canadian tax.',
     published: '2026-12-18',
@@ -158,7 +158,7 @@ export const posts = [
 
   {
     slug: 'how-many-iptv-connections',
-    title: 'Sofa TV: How Many IPTV Connections Does a Home Need?',
+    title: 'Sofa TV | How Many IPTV Connections Does a Home Need?',
     h1: 'How many IPTV connections does a home need? Count the screens, not the TVs',
     description: 'Sofa TV explains how many IPTV connections a home needs: what a screen means, three real evenings worked out, and 1, 2 or 3 screens priced.',
     published: '2026-12-18',

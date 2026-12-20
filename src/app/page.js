@@ -1,5 +1,5 @@
 import Link from '@/components/Link';
-import Img from '@/components/Img';
+import Img, { preloadHero } from '@/components/Img';
 import PricingCards from '@/components/PricingCards';
 import JsonLd from '@/components/JsonLd';
 import { Section, SectionHead, CtaBand, Reel } from '@/components/Shell';
@@ -42,6 +42,7 @@ const households = [
 ];
 
 export default function Home() {
+  preloadHero('hall');
   const data = graph(
     organization(),
     website(),
@@ -59,16 +60,16 @@ export default function Home() {
         </div>
         <div className="sf-wrap sf-hero-inner">
           <div className="sf-hero-copy">
-            <h1>Sofa TV and Sofa IPTV: a family IPTV subscription for every screen at home</h1>
+            <h1>A family IPTV subscription for every screen at home: <span className="sf-nowrap">Sofa TV</span></h1>
             <p className="sf-hero-lead">
-              Sofa TV is a family IPTV subscription for the whole house: 40,000+ live channels and 200,000+ movies and
-              series in 4K, on one, two or three screens at once. Plans start at $35 for 3 months, and the 12-month plan
-              works out to $5.75 a month. Not sure yet? See the <Link href="/channels/">live channels for USA and Canada</Link>.
+              Sofa TV is a family IPTV subscription: one plan for the screens your household watches in the same evening.
+              You get 40,000+ live channels and 200,000+ movies and series in 4K, from $5.75 a month on the 12-month plan.
+              See the <Link href="/channels/">live channels for USA and Canada</Link> or <a href="#household">which plan fits your household</a>.
             </p>
             <div className="sf-hero-actions">
-              <Link className="sf-btn" href="/pricing/">See Sofa TV plans from $35</Link>
+              <Link className="sf-btn" href="/pricing/">Pick your household’s plan</Link>
               <a className="sf-btn sf-btn--light" href={waLink(wa.trial)} target="_blank" rel="noopener noreferrer">
-                <IconChat width={20} height={20} /> Ask for a free trial
+                <IconChat width={20} height={20} /> Try it free on WhatsApp first
               </a>
             </div>
             <ul className="sf-facts">
@@ -83,15 +84,15 @@ export default function Home() {
       <Section>
         <SectionHead
           title="Sofa IPTV plans: one, two or three screens, the same lineup"
-          intro="Every plan has the same channels, movies and features. You choose how long it runs and how many screens play at once. Prices are in US dollars."
+          intro="Every plan has the same channels, movies and features. Choose how long it runs and how many screens play at once in your home. Prices are in US dollars."
         />
         <PricingCards idPrefix="home-plans" />
         <p className="sf-plan-foot">
-          {rich('Every plan has a 5-day refund window for unresolved technical problems. [What every plan includes](/features/) lists the rest.')}
+          {rich('Not sure how many screens? [See which plan fits your household](/#household). Every plan has a 5-day refund window for unresolved technical problems, and [what every plan includes](/features/) lists the rest.')}
         </p>
       </Section>
 
-      <Section alt>
+      <Section alt id="household">
         <SectionHead
           title="Which plan fits your household?"
           intro="Count the screens that play in the same evening, not the TVs you own. Three typical homes, priced on the 12-month plan."
@@ -108,7 +109,7 @@ export default function Home() {
 
       <Section>
         <SectionHead
-          title="What is in the lineup"
+          title="What the whole family can watch"
           intro="40,000+ live channels in six groups, and 200,000+ movies and series on demand. Where each group starts and how the guide works is explained on the channels page."
         />
         <Cards
@@ -137,7 +138,7 @@ export default function Home() {
 
       <Section>
         <SectionHead
-          title="Watching in four steps"
+          title="From order to first channel, in four steps"
           intro="From order to first channel usually takes a quarter of an hour per TV."
         />
         <Steps items={steps} />
@@ -171,7 +172,7 @@ export default function Home() {
       </Section>
 
       <Section>
-        <SectionHead title="Three guides from the support team" intro="Practical articles, each with a worked table." />
+        <SectionHead title="Three evening reads from the support team" intro="Short guides for a family home, each with a worked table." />
         <div className="sf-cards sf-cards--3">
           {posts.map((p) => (
             <article key={p.slug} className="sf-card">
@@ -185,10 +186,10 @@ export default function Home() {
       </Section>
 
       <CtaBand
-        title="Try it on your own screen first"
+        title="Try it on your own sofa first"
         text="Ask for a free trial on WhatsApp, or learn [who is behind Sofa TV](/about/) and how [reseller credit packages](/reseller/) work. For a fault, see [what to do when a stream stops](/support/)."
         waText={wa.trial}
-        waLabel="Request a free trial"
+        waLabel="Try it free on WhatsApp first"
       />
     </>
   );

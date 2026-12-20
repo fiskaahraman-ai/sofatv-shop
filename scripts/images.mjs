@@ -16,7 +16,38 @@ fs.mkdirSync(imgDir, { recursive: true });
 fs.mkdirSync(ogDir, { recursive: true });
 
 const manifest = {};
+// Hero images: AVIF + WebP, desktop canvas (cut + mirrored left extension) and a separate phone crop.
+async function heroSet(im) {
+  const input = path.join(srcDir, im.source);
+  const entry = { hero: true };
+  const encode = async (buf, base, w, h) => {
+    const r = sharp(buf).resize({ width: w, height: h, kernel: 'lanczos3' }).sharpen({ sigma: 0.5 });
+    await r.clone().avif({ quality: im.avifQuality || 52, effort: 6 }).toFile(path.join(imgDir, `${base}-${w}.avif`));
+    await r.clone().webp({ quality: im.quality || 72 }).toFile(path.join(imgDir, `${base}-${w}.webp`));
+  };
+  const d = im.desktop;
+  let desk = await sharp(input).extract(d.cut).toBuffer();
+  if (d.extendLeft) {
+    const left = await sharp(input).extract({ left: d.cut.left, top: d.cut.top, width: d.extendLeft, height: d.cut.height }).flop().toBuffer();
+    desk = await sharp({ create: { width: d.cut.width + d.extendLeft, height: d.cut.height, channels: 3, background: '#2A1A12' } })
+      .composite([{ input: left, left: 0, top: 0 }, { input: desk, left: d.extendLeft, top: 0 }]).png().toBuffer();
+  }
+  const dm = await sharp(desk).metadata();
+  entry.widths = d.widths.filter((w) => w <= dm.width);
+  for (const w of entry.widths) await encode(desk, im.name, w, Math.round((w * dm.height) / dm.width));
+  entry.width = Math.max(...entry.widths);
+  entry.height = Math.round((entry.width * dm.height) / dm.width);
+  const p = im.phone;
+  const ph = await sharp(input).extract(p.cut).toBuffer();
+  const pm = await sharp(ph).metadata();
+  entry.phone = { widths: p.widths.filter((w) => w <= pm.width) };
+  for (const w of entry.phone.widths) await encode(ph, `${im.name}-m`, w, Math.round((w * pm.height) / pm.width));
+  entry.phone.width = Math.max(...entry.phone.widths);
+  entry.phone.height = Math.round((entry.phone.width * pm.height) / pm.width);
+  return entry;
+}
 for (const im of images) {
+  if (im.hero) { manifest[im.name] = await heroSet(im); continue; }
   const input = path.join(srcDir, im.source);
   const meta0 = await sharp(input).metadata();
   const [rw, rh] = im.ratio;
@@ -63,7 +94,7 @@ const hero = path.join(srcDir, 'hall.jpg');
 let n = 0;
 for (const p of pages) {
   const slug = p.path === '/' ? 'home' : p.path.replace(/^\/|\/$/g, '').replace(/\//g, '-');
-  const title = p.title.replace(/^Sofa TV[:,]?\s*/, '').replace(/^and Sofa IPTV:\s*/, '') || p.title;
+  const title = p.title.replace(/^Sofa TV[:,]?\s*/, '').replace(/^\|\s*/, '') || p.title;
   const lines = wrap(title, 24);
   const offset = (n++ * 137) % 600;
   const bg = await sharp(hero)

@@ -20,9 +20,9 @@ export function PageHead({ crumbs, h1, lead, updated }) {
   );
 }
 
-export function Section({ alt = false, narrow = false, children, className = '' }) {
+export function Section({ alt = false, narrow = false, children, className = '', id }) {
   return (
-    <section className={`sf-sec${alt ? ' sf-sec--alt' : ''} ${className}`}>
+    <section id={id} className={`sf-sec${alt ? ' sf-sec--alt' : ''} ${className}`}>
       <div className={`sf-wrap${narrow ? ' sf-narrow sf-prose' : ''}`}>{children}</div>
     </section>
   );

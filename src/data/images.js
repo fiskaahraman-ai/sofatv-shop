@@ -1,7 +1,13 @@
 // Image registry. Sources live in assets/source (real Unsplash photos, free to use, copied and re-encoded).
 // scripts/images.mjs writes public/img/<name>-<width>.webp and src/data/image-manifest.json from this list.
 export const images = [
-  { name: 'hall', source: 'hall.jpg', quality: 74, widths: [640, 960, 1280, 1920], ratio: [16, 9], position: 'centre' },
+  // Hero. Desktop: source cut at x=2050 (faces sit right of the text column), left side mirrored to widen the canvas.
+  // Phone: separate 3:2 crop of both faces, shown above the text. AVIF + WebP, see scripts/images.mjs.
+  {
+    name: 'hall', source: 'hall.jpg', hero: true, avifQuality: 52, quality: 72,
+    desktop: { cut: { left: 0, top: 0, width: 2050, height: 1350 }, extendLeft: 800, widths: [1080, 1280, 1600, 1920, 2400] },
+    phone: { cut: { left: 560, top: 150, width: 1800, height: 1200 }, widths: [480, 640, 828, 1080] },
+  },
   { name: 'reel-1', source: 'reel1.jpg', widths: [320, 480, 640], ratio: [2, 3], position: 'attention' },
   { name: 'reel-2', source: 'reel2.jpg', widths: [320, 480, 640], ratio: [2, 3], position: 'attention' },
   { name: 'reel-3', source: 'reel3.jpg', widths: [320, 480, 640], ratio: [2, 3], position: 'attention' },

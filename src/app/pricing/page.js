@@ -33,7 +33,7 @@ export default function PricingPage() {
         lead="These IPTV subscription plans share one lineup of 40,000+ live channels and 200,000+ movies and series in 4K. Choose 3, 6 or 12 months, then choose how many screens play at the same time. The lowest price is $5.75 a month on the 12-month plan with one screen. Prices are in US dollars."
       />
       <Section>
-        <SectionHead title="Choose your screens, then your plan length" intro="Switch the screens above the cards and the prices below update. Two screens cost twice the one-screen price minus 10%; three screens cost three times the one-screen price." />
+        <SectionHead title="How many screens play at once in your home?" intro="Switch the screens above the cards and the prices below update. Two screens cost twice the one-screen price minus 10%; three screens cost three times the one-screen price." />
         <PricingCards idPrefix="plans" />
       </Section>
       <Section alt>
@@ -43,6 +43,7 @@ export default function PricingPage() {
           <Table caption="Monthly equivalent in US dollars" head={['Plan', '1 screen', '2 screens', '3 screens']} rows={perMonthRows} />
           <h2>Before you order</h2>
           <ul className="sf-list">
+            <li>{rich('Not sure which size fits? Read [which plan fits your household](/#household), with three typical homes.')}</li>
             <li>{rich('Not sure about the lineup or your device? [Test it free before you choose](/free-trial/) on WhatsApp.')}</li>
             <li>{rich('Count the screens that play together, not the TVs you own: [counting screens in your household](/blog/how-many-iptv-connections/).')}</li>
             <li>{rich('See how a plan compares with a cable bill in [the yearly cost next to cable](/blog/iptv-vs-cable-cost/).')}</li>

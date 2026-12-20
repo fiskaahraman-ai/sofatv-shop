@@ -63,7 +63,7 @@ export default async function Post({ params }) {
         title="Test it on your own evening"
         text="Ask for a free trial on WhatsApp and run the checks from this guide on your own TV."
         waText="Hello Sofa TV, I would like a free trial. My device is: "
-        waLabel="Ask for a free trial"
+        waLabel="Try it free on WhatsApp first"
         href="/blog/"
         hrefLabel="more IPTV guides"
       />

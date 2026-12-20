@@ -95,12 +95,12 @@ export const pages = {
         ],
       },
     ],
-    cta: { title: 'See the real list on your own screen', text: 'Ask for a free trial on WhatsApp and open the groups above on the device you use every day.', waText: 'Hello Sofa TV, I would like to see the channel list in a free trial. My device is: ', waLabel: 'Ask for a free trial', href: '/devices/', hrefLabel: 'check your device' },
+    cta: { title: 'See the real list on your own screen', text: 'Ask for a free trial on WhatsApp and open the groups above on the device you use every day.', waText: 'Hello Sofa TV, I would like to see the channel list in a free trial. My device is: ', waLabel: 'Try it free on WhatsApp first', href: '/devices/', hrefLabel: 'check your device' },
   },
 
   features: {
     meta: 'features',
-    h1: 'What is included in an IPTV subscription from Sofa TV',
+    h1: 'IPTV subscription features: what every Sofa TV plan includes',
     lead: 'This page lists what is included in an IPTV subscription from Sofa TV, so you can compare it with any other seller line by line. Every plan has the same features; the only things that change are the length of the plan and the number of screens. The table says where you can check each item yourself.',
     crumbs: [{ label: 'Home', href: '/' }, { label: 'Features', href: '/features/' }],
     sections: [
@@ -136,7 +136,7 @@ export const pages = {
         ],
       },
     ],
-    cta: { title: 'Test the features on your own device', text: 'The free trial runs the same service as a paid plan, so what you see in the first hour is what you would buy.', waText: 'Hello Sofa TV, I would like a free trial to check the features. My device is: ', waLabel: 'Request a free trial', href: '/setup/', hrefLabel: 'read the setup steps' },
+    cta: { title: 'Test the features on your own device', text: 'The free trial runs the same service as a paid plan, so what you see in the first hour is what you would buy.', waText: 'Hello Sofa TV, I would like a free trial to check the features. My device is: ', waLabel: 'Try it free on WhatsApp first', href: '/setup/', hrefLabel: 'read the setup steps' },
   },
 
   devices: {
@@ -340,7 +340,7 @@ export const pages = {
         ],
       },
     ],
-    cta: { title: 'Ask for your free trial now', text: 'One message with your device name is enough to start.', waText: wa_trial_text(), waLabel: 'Ask for a free trial', href: '/pricing/', hrefLabel: 'see the plans first' },
+    cta: { title: 'Ask for your free trial now', text: 'One message with your device name is enough to start.', waText: wa_trial_text(), waLabel: 'Try it free on WhatsApp first', href: '/pricing/', hrefLabel: 'see the plans first' },
   },
 
   reseller: {
@@ -643,5 +643,5 @@ export const pages = {
 };
 
 function wa_trial_text() {
-  return 'Hello Sofa TV, I would like to ask for a free trial. My device is: ';
+  return 'Hello Sofa TV, I would like to try it free first. At home we watch on this many screens: ; my device is: ';
 }

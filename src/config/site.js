@@ -22,7 +22,7 @@ export const waLink = (text) =>
   `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`;
 
 export const wa = {
-  trial: 'Hello Sofa TV, I would like to ask for a free trial. My device is: ',
+  trial: 'Hello Sofa TV, I would like to try it free first. At home we watch on this many screens: ; my device is: ',
   help: 'Hello Sofa TV, I need help with my subscription. The problem is: ',
   general: 'Hello Sofa TV, I have a question about your IPTV plans: ',
   reseller: 'Hello Sofa TV, I am interested in the reseller credit packages: ',
