@@ -3,6 +3,7 @@
 export const guides = [
   {
     key: 'firestick',
+    updated: '2026-12-18',
     device: 'Firestick and Fire TV',
     short: 'Fire TV Stick, Fire TV Cube and Fire TV sets',
     login: 'Xtream Codes or M3U in a player app',
@@ -31,6 +32,7 @@ export const guides = [
   },
   {
     key: 'android-tv',
+    updated: '2026-12-18',
     device: 'Android TV and Google TV',
     short: 'Google TV, Nvidia Shield and Android TV boxes',
     login: 'Xtream Codes or M3U in a player app',
@@ -57,6 +59,7 @@ export const guides = [
   },
   {
     key: 'samsung-tv',
+    updated: '2026-12-18',
     device: 'Samsung Smart TV',
     short: 'Samsung televisions on Tizen',
     login: 'Xtream Codes or M3U, depending on the app',
@@ -83,6 +86,7 @@ export const guides = [
   },
   {
     key: 'lg-tv',
+    updated: '2026-12-18',
     device: 'LG Smart TV',
     short: 'LG televisions on webOS',
     login: 'Xtream Codes or M3U, depending on the app',
@@ -109,6 +113,7 @@ export const guides = [
   },
   {
     key: 'apple-tv',
+    updated: '2026-12-18',
     device: 'Apple TV',
     short: 'Apple TV HD and Apple TV 4K on tvOS',
     login: 'Xtream Codes or M3U in a player app',
@@ -135,6 +140,7 @@ export const guides = [
   },
   {
     key: 'mag-box',
+    updated: '2026-12-18',
     device: 'MAG box',
     short: 'MAG 322, 420, 424 and similar boxes',
     login: 'Portal URL tied to the box\'s MAC address',
@@ -161,6 +167,7 @@ export const guides = [
   },
   {
     key: 'iphone',
+    updated: '2026-12-18',
     device: 'iPhone and iPad',
     short: 'iPhone, iPad and iPod touch',
     login: 'Xtream Codes or M3U in a player app',
@@ -187,6 +194,7 @@ export const guides = [
   },
   {
     key: 'android-phone',
+    updated: '2026-12-18',
     device: 'Android phone and tablet',
     short: 'Android phones and tablets',
     login: 'Xtream Codes or M3U in a player app',
@@ -213,6 +221,7 @@ export const guides = [
   },
   {
     key: 'windows-pc',
+    updated: '2026-12-18',
     device: 'Windows PC',
     short: 'Windows 10 and Windows 11 computers',
     login: 'M3U link in VLC, or Xtream in a desktop player',
@@ -239,6 +248,7 @@ export const guides = [
   },
   {
     key: 'mac',
+    updated: '2026-12-18',
     device: 'Mac',
     short: 'Macs running macOS',
     login: 'M3U link in VLC, or Xtream in a macOS player',
