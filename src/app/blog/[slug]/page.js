@@ -61,7 +61,7 @@ export default async function Post({ params }) {
       </Section>
       <CtaBand
         title="Test it on your own evening"
-        text="Ask for a free trial on WhatsApp and run the checks from this guide on your own TV."
+        text={p.ctaText}
         waText="Hello Sofa TV, I would like a free trial. My device is: "
         waLabel="Try it free on WhatsApp first"
         href="/blog/"

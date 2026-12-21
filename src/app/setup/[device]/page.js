@@ -20,7 +20,7 @@ export async function generateMetadata({ params }) {
   return buildMetadata({ path: `/setup/iptv-${g.key}/`, ...guideMeta[g.key] });
 }
 
-const dateLabel = new Date(site.updated + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const fmtDate = (iso) => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 
 export default async function GuidePage({ params }) {
   const { device } = await params;
@@ -42,13 +42,13 @@ export default async function GuidePage({ params }) {
   return (
     <>
       <JsonLd data={data} />
-      <PageHead crumbs={crumbs} h1={g.h1} lead={g.lead} updated={{ iso: site.updated, label: dateLabel }} />
+      <PageHead crumbs={crumbs} h1={g.h1} lead={g.lead} updated={{ iso: g.updated, label: fmtDate(g.updated) }} />
       <Section narrow>
         <h2>What you need before you start</h2>
         <ul className="sf-list">{g.need.map((n, i) => <li key={i}>{rich(n)}</li>)}</ul>
       </Section>
       <Section alt narrow>
-        <h2>The steps, with the menu names</h2>
+        <h2>{g.kw}: the steps, with the menu names</h2>
         <Steps items={g.steps} />
       </Section>
       <Section narrow>
@@ -60,7 +60,7 @@ export default async function GuidePage({ params }) {
       </Section>
       <CtaBand
         title={`Need a hand with ${g.device}?`}
-        text="Send us the model and the step you reached. We answer on WhatsApp around the clock."
+        text={`If your ${g.kw} stops at a step, send us the model and the step you reached. We answer on WhatsApp around the clock.`}
         waText={`Hello Sofa TV, I need help with setup on ${g.device}. I am at step: `}
         waLabel="Get setup help"
       />

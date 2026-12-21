@@ -29,7 +29,7 @@ export default function PricingPage() {
       <JsonLd data={data} />
       <PageHead
         crumbs={crumbs}
-        h1="IPTV subscription plans for one, two or three screens"
+        h1="IPTV subscription plans, priced by the screens your household uses"
         lead="These IPTV subscription plans share one lineup of 40,000+ live channels and 200,000+ movies and series in 4K. Choose 3, 6 or 12 months, then choose how many screens play at the same time. The lowest price is $5.75 a month on the 12-month plan with one screen. Prices are in US dollars."
       />
       <Section>
@@ -38,26 +38,26 @@ export default function PricingPage() {
       </Section>
       <Section alt>
         <div className="sf-prose sf-narrow">
-          <h2>What a month costs on each plan</h2>
+          <h2>What IPTV subscription plans cost per month</h2>
           <p>The same prices turned into a monthly figure, so you can compare plan lengths and screen counts without a calculator.</p>
           <Table caption="Monthly equivalent in US dollars" head={['Plan', '1 screen', '2 screens', '3 screens']} rows={perMonthRows} />
           <h2>Before you order</h2>
           <ul className="sf-list">
             <li>{rich('Not sure which size fits? Read [which plan fits your household](/#household), with three typical homes.')}</li>
-            <li>{rich('Not sure about the lineup or your device? [Test it free before you choose](/free-trial/) on WhatsApp.')}</li>
-            <li>{rich('Count the screens that play together, not the TVs you own: [counting screens in your household](/blog/how-many-iptv-connections/).')}</li>
-            <li>{rich('See how a plan compares with a cable bill in [the yearly cost next to cable](/blog/iptv-vs-cable-cost/).')}</li>
-            <li>{rich('Check that [your TV works first](/devices/), then [install it on your device](/setup/).')}</li>
-            <li>{rich('Know what you get: [what is in every plan](/features/) and [what the channel lineup covers](/channels/).')}</li>
+            <li>{rich('Not sure about the lineup or your device? [Test an IPTV free trial before you choose](/free-trial/) on WhatsApp.')}</li>
+            <li>{rich('Count the screens that play together, not the TVs you own: [how many IPTV connections your household needs](/blog/how-many-iptv-connections/).')}</li>
+            <li>{rich('See how a plan compares with a cable bill in [IPTV vs cable cost worked out for a year](/blog/iptv-vs-cable-cost/).')}</li>
+            <li>{rich('Check [IPTV supported devices for your TV](/devices/) first, then follow the [IPTV setup guide for your device](/setup/).')}</li>
+            <li>{rich('Know what you get: [IPTV subscription features in every plan](/features/) and [the IPTV channel list by category](/channels/).')}</li>
           </ul>
           <h2>Refunds</h2>
-          <p>{rich('Every plan has a 5-day refund window for technical problems that stay unresolved. The [refund policy](/refund/) explains how to claim it. Questions about payment or screens are answered in the [answers to common questions](/faq/).')}</p>
-          <p>{rich('Selling to your own clients? See [buying credits to resell](/reseller/). Back to [Sofa TV](/).')}</p>
+          <p>{rich('Every plan has a 5-day refund window for technical problems that stay unresolved. The [refund policy](/refund/) explains how to claim it. Questions about payment or screens are answered in the [IPTV FAQ answers](/faq/).')}</p>
+          <p>{rich('Selling to your own clients? See the [IPTV reseller program credits](/reseller/). Back to the [family IPTV subscription overview](/).')}</p>
         </div>
       </Section>
       <CtaBand
         title="Ready to order?"
-        text="Press the order button on a plan and WhatsApp opens with your choice written for you. Support replies at any hour."
+        text="Press the order button on one of the IPTV subscription plans and WhatsApp opens with your choice written for you. Support replies at any hour."
         waText="Hello Sofa TV, I have a question about the plans: "
         waLabel="Ask before you order"
         href="/free-trial/"

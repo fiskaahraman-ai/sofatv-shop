@@ -3,28 +3,28 @@
 import { guides } from './guides.js';
 
 const guideLinkText = {
-  firestick: 'Firestick and Fire TV steps',
-  'android-tv': 'Android TV and Google TV steps',
-  'samsung-tv': 'Samsung Smart TV steps',
-  'lg-tv': 'LG webOS steps',
-  'apple-tv': 'Apple TV steps',
-  'mag-box': 'MAG box steps',
-  iphone: 'iPhone and iPad steps',
-  'android-phone': 'Android phone and tablet steps',
-  'windows-pc': 'Windows PC steps',
-  mac: 'Mac steps',
+  firestick: 'Firestick IPTV setup steps',
+  'android-tv': 'Android TV IPTV setup steps',
+  'samsung-tv': 'Samsung Smart TV IPTV setup steps',
+  'lg-tv': 'LG webOS TV IPTV setup steps',
+  'apple-tv': 'Apple TV IPTV setup steps',
+  'mag-box': 'MAG box IPTV setup steps',
+  iphone: 'iPhone and iPad IPTV setup steps',
+  'android-phone': 'Android phone and tablet IPTV setup steps',
+  'windows-pc': 'Windows PC IPTV setup steps',
+  mac: 'Mac IPTV setup steps',
 };
 const hubLinkText = {
-  firestick: 'Firestick and Fire TV setup',
-  'android-tv': 'Android TV and Google TV setup',
-  'samsung-tv': 'Samsung TV setup',
-  'lg-tv': 'LG webOS setup',
-  'apple-tv': 'Apple TV setup',
-  'mag-box': 'MAG box setup',
-  iphone: 'iPhone and iPad setup',
-  'android-phone': 'Android phone and tablet setup',
-  'windows-pc': 'Windows PC setup',
-  mac: 'Mac setup',
+  firestick: 'IPTV setup for Firestick and Fire TV',
+  'android-tv': 'IPTV setup for Android TV and Google TV',
+  'samsung-tv': 'IPTV setup for Samsung Smart TV',
+  'lg-tv': 'IPTV setup for LG webOS TV',
+  'apple-tv': 'IPTV setup for Apple TV',
+  'mag-box': 'IPTV setup for a MAG box',
+  iphone: 'IPTV setup for iPhone and iPad',
+  'android-phone': 'IPTV setup for Android phone and tablet',
+  'windows-pc': 'IPTV setup for Windows PC',
+  mac: 'IPTV setup for Mac',
 };
 const xtreamLinkText = {
   firestick: 'Firestick login steps',
@@ -41,14 +41,14 @@ const guideCell = (g, text) => `[${text}](/setup/iptv-${g.key}/)`;
 export const pages = {
   channels: {
     meta: 'channels',
-    h1: 'IPTV channels for USA and Canada, in six categories',
-    lead: 'Sofa TV carries more than 40,000 live IPTV channels for USA and Canada households, with Europe and the rest of the world alongside. We describe the lineup by category, not by channel name, because the list moves and a fixed list on a web page would be out of date within weeks. Beside live TV sit 200,000+ movies and series on demand and a TV guide.',
+    h1: 'The IPTV channel list: six groups the whole family can browse',
+    lead: 'The Sofa TV IPTV channel list holds more than 40,000 live channels for USA and Canada households, with Europe and the rest of the world alongside. We describe the lineup by category, not by channel name, because the list moves and a fixed list on a web page would be out of date within weeks. Beside live TV sit 200,000+ movies and series on demand and a TV guide.',
     crumbs: [{ label: 'Home', href: '/' }, { label: 'Channels', href: '/channels/' }],
     sections: [
       {
         alt: false,
         blocks: [
-          { t: 'h2', x: 'How the 40,000+ channels are organised' },
+          { t: 'h2', x: 'How the IPTV channel list is organised into six groups' },
           { t: 'p', x: 'Every channel sits in one of the groups below inside the player. The count of 40,000+ includes channels in many languages, so a large share of it will not matter to you. The groups are what you will actually browse.' },
           {
             t: 'cards',
@@ -69,7 +69,7 @@ export const pages = {
         narrow: true,
         blocks: [
           { t: 'h2', x: 'Live TV and on demand are separate lists' },
-          { t: 'p', x: 'Live channels follow the TV guide and play what is on now. The on-demand library of movies and series plays any time you start it. Both come with every plan, so you do not choose between them. Picture quality is 4K and Full HD where the source provides it; not every channel is in 4K, and a stream in 4K needs more speed, which the [EPG and 4K details](/features/) page puts in numbers.' },
+          { t: 'p', x: 'Live channels follow the TV guide and play what is on now. The on-demand library of movies and series plays any time you start it. Both come with every plan, so you do not choose between them. Picture quality is 4K and Full HD where the source provides it; not every channel is in 4K, and a stream in 4K needs more speed, which the [IPTV subscription features such as EPG and 4K](/features/) page puts in numbers.' },
           {
             t: 'table',
             caption: 'Where to look in the player for each need',
@@ -89,25 +89,25 @@ export const pages = {
         narrow: true,
         blocks: [
           { t: 'h2', x: 'Check the lineup before you pay' },
-          { t: 'p', x: 'A list of numbers does not tell you whether your channels are there. A [free trial on WhatsApp](/free-trial/) lets you open the real list on your own device and look for what you watch. If a group does not load, the [fixes when channels will not load](/support/) list the causes, and the quality depends partly on your line.' },
-          { t: 'p', x: 'The [login you enter](/xtream-codes-vs-m3u/) decides how the list is laid out in some apps, with Xtream Codes giving separate live, movie and series sections. If you are weighing this against a cable package, [replacing a cable lineup](/blog/iptv-vs-cable-cost/) shows the cost side, and [pick your plan length](/pricing/) compares 3, 6 and 12 months.' },
-          { t: 'note', x: 'We do not publish channel names or logos. The mix of channels changes over time, and a fixed list would not stay true. Ask during the trial if there is a specific kind of channel you need.' },
+          { t: 'p', x: 'A list of numbers does not tell you whether your channels are there. An [IPTV free trial on WhatsApp](/free-trial/) lets you open the real list on your own device and look for what you watch. If a group does not load, the [fixes when channels will not load](/support/) list the causes, and the quality depends partly on your line.' },
+          { t: 'p', x: 'The [Xtream Codes or M3U login](/xtream-codes-vs-m3u/) you enter decides how the list is laid out in some apps, with Xtream Codes giving separate live, movie and series sections. If you are weighing this against a cable package, [replacing a cable lineup](/blog/iptv-vs-cable-cost/) shows the cost side, and [IPTV subscription plans by length](/pricing/) compare 3, 6 and 12 months.' },
+          { t: 'note', x: 'We keep this IPTV channel list to categories, not channel names or logos. The mix of channels changes over time, and a fixed list would not stay true. Ask during the trial if there is a specific kind of channel you need.' },
         ],
       },
     ],
-    cta: { title: 'See the real list on your own screen', text: 'Ask for a free trial on WhatsApp and open the groups above on the device you use every day.', waText: 'Hello Sofa TV, I would like to see the channel list in a free trial. My device is: ', waLabel: 'Try it free on WhatsApp first', href: '/devices/', hrefLabel: 'check your device' },
+    cta: { title: 'See the real list on your own screen', text: 'Ask for a free trial on WhatsApp and open the IPTV channel list on the device you use every day.', waText: 'Hello Sofa TV, I would like to see the channel list in a free trial. My device is: ', waLabel: 'Try it free on WhatsApp first', href: '/devices/', hrefLabel: 'check IPTV supported devices' },
   },
 
   features: {
     meta: 'features',
-    h1: 'IPTV subscription features: what every Sofa TV plan includes',
-    lead: 'This page lists what is included in an IPTV subscription from Sofa TV, so you can compare it with any other seller line by line. Every plan has the same features; the only things that change are the length of the plan and the number of screens. The table says where you can check each item yourself.',
+    h1: 'IPTV subscription features: what a household gets on every Sofa TV plan',
+    lead: 'This page lists the IPTV subscription features included in every Sofa TV plan, so you can compare them with any other seller line by line. Every plan has the same features; the only things that change are the length of the plan and the number of screens. The table says where you can check each item yourself.',
     crumbs: [{ label: 'Home', href: '/' }, { label: 'Features', href: '/features/' }],
     sections: [
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'Included in every plan' },
+          { t: 'h2', x: 'IPTV subscription features included in every plan' },
           {
             t: 'table',
             caption: 'Features, what each one means and where you can check it',
@@ -126,13 +126,13 @@ export const pages = {
             ],
           },
           { t: 'h2', x: 'What 4K means in practice' },
-          { t: 'p', x: 'A 4K stream carries about four times the pixels of Full HD, so it needs more speed and a screen that can show it. As a rule of thumb a 4K stream wants around 25 Mbps and Full HD around 8 Mbps, per screen. This is a general streaming rule, not a Sofa TV measurement, and the table in [why streams stall at night](/blog/iptv-buffering-at-night/) turns it into a sizing method for your house.' },
+          { t: 'p', x: 'A 4K stream carries about four times the pixels of Full HD, so it needs more speed and a screen that can show it. As a rule of thumb a 4K stream wants around 25 Mbps and Full HD around 8 Mbps, per screen. This is a general streaming rule, not a Sofa TV measurement, and the table in [why IPTV buffering at night happens](/blog/iptv-buffering-at-night/) turns it into a sizing method for your house.' },
           { t: 'h2', x: 'Xtream Codes and M3U: why both are offered' },
-          { t: 'p', x: 'Players differ. Some want a server URL with a username and password (Xtream Codes), and some only accept one long playlist link (M3U). Offering both means we can match your device instead of asking you to change it. The page on [Xtream versus M3U in detail](/xtream-codes-vs-m3u/) shows which one each kind of player prefers.' },
+          { t: 'p', x: 'Players differ. Some want a server URL with a username and password (Xtream Codes), and some only accept one long playlist link (M3U). Offering both means we can match your device instead of asking you to change it. The page on [Xtream Codes vs M3U in detail](/xtream-codes-vs-m3u/) shows which one each kind of player prefers.' },
           { t: 'h2', x: 'The TV guide, and why it can be empty on day one' },
           { t: 'p', x: 'The guide downloads after the channel list, and a big list can take a few minutes the first time. A guide that stays empty after that is worth a message to support with the player name. A handful of channels may have no guide data even when the rest are fine.' },
           { t: 'h2', x: 'Screens, plan lengths and what they change' },
-          { t: 'p', x: 'The screens you choose set how many streams can play at the same moment. The plan length sets the monthly cost. The feature list above stays the same. Look at the [prices for the same features](/pricing/) when you are ready, check the [devices behind these features](/devices/) for compatibility, and browse [the live and VOD lineup](/channels/) by category.' },
+          { t: 'p', x: 'The screens you choose set how many streams can play at the same moment. The plan length sets the monthly cost. The IPTV subscription features above stay the same. Look at the [IPTV subscription plans with the same features](/pricing/) when you are ready, check the [IPTV supported devices behind these features](/devices/) for compatibility, and browse [the IPTV channel list and VOD lineup](/channels/) by category.' },
         ],
       },
     ],
@@ -148,7 +148,7 @@ export const pages = {
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'Compatibility table' },
+          { t: 'h2', x: 'IPTV supported devices at a glance: the compatibility table' },
           {
             t: 'table',
             caption: 'Ten kinds of device, the login each one uses and where the steps are',
@@ -181,7 +181,7 @@ export const pages = {
             'A phone or tablet: a player from the App Store or Google Play, for use away from the TV.',
             'A computer: VLC with an M3U link, or a desktop player with Xtream details.',
           ] },
-          { t: 'p', x: 'All the steps hang together on the [setup hub](/setup/), which also lists what to have ready, and the screens you can use at the same time depend on the plan.' },
+          { t: 'p', x: 'All the steps hang together on the [IPTV setup guide for each device](/setup/), which also lists what to have ready, and the screens you can use at the same time depend on the plan. A screen that is not among the IPTV supported devices above can usually join through a Firestick.' },
         ],
       },
     ],
@@ -190,14 +190,14 @@ export const pages = {
 
   setup: {
     meta: 'setup',
-    h1: 'IPTV setup guide for every device in the house',
+    h1: 'IPTV setup guide: pick the device, then follow its steps',
     lead: 'This IPTV setup guide is a map: pick your device, follow its steps, and check the fault table if something stops. Whatever the device, the job has the same four parts, which are a player app, a login type, your details and a first load of the lists. Allow ten to fifteen minutes for each screen.',
     crumbs: [{ label: 'Home', href: '/' }, { label: 'Setup', href: '/setup/' }],
     sections: [
       {
         narrow: false,
         blocks: [
-          { t: 'h2', x: 'Pick your device' },
+          { t: 'h2', x: 'Pick your device from the IPTV setup guide' },
           {
             t: 'cards',
             cols: 2,
@@ -221,7 +221,7 @@ export const pages = {
             'Free storage on the device, around 500 MB for a player and its lists.',
             'Ten minutes without interruptions, because a first load of 40,000+ channels takes a while.',
           ] },
-          { t: 'p', x: 'Do not have the login yet? [Ask for a free trial](/free-trial/) and we send one, so you can follow the steps with a real login rather than a sample.' },
+          { t: 'p', x: 'Do not have the login yet? [Ask for an IPTV free trial](/free-trial/) and we send one, so you can follow the steps with a real login rather than a sample.' },
         ],
       },
       {
@@ -230,11 +230,11 @@ export const pages = {
           { t: 'h2', x: 'The same four steps on every device' },
           { t: 'steps', items: [
             { title: 'Install a player', body: 'Use the device\'s own store: Appstore or Downloader on Fire TV, Google Play on Android, the App Store on Apple devices, the Apps panel on Samsung, the Content Store on LG.' },
-            { title: 'Choose the login type', body: 'Pick Xtream Codes if the player offers it, otherwise the M3U link. The [which login to enter](/xtream-codes-vs-m3u/) page gives a table by device.' },
+            { title: 'Choose the login type', body: 'Pick Xtream Codes if the player offers it, otherwise the M3U link. The [Xtream Codes vs M3U comparison](/xtream-codes-vs-m3u/) page gives a table by device.' },
             { title: 'Type your details', body: 'Enter the server URL, username and password exactly as sent, without spaces at the ends. A long link is easier to paste from a phone message than to type on a remote.' },
             { title: 'Wait for the first load', body: 'Channels appear first, then movies and series, then the guide. Start one live channel, one film and look at the guide before you close the app.' },
           ] },
-          { t: 'p', x: 'If setup stops with an error, open the [error table](/support/) for the symptom you see. The [compatibility table](/devices/) shows whether your model is on the list. For tips that reach beyond one device, the [setup tips on the blog](/blog/) include a speed test method and a way to size your connection.' },
+          { t: 'p', x: 'If setup stops with an error, open the [error table for IPTV not working](/support/) for the symptom you see. The [IPTV supported devices table](/devices/) shows whether your model is on the list. For tips that reach beyond one device, the [setup tips on the blog](/blog/) include a speed test method and a way to size your connection. Keep this IPTV setup guide open on a phone while you work on the TV.' },
         ],
       },
     ],
@@ -243,14 +243,14 @@ export const pages = {
 
   support: {
     meta: 'support',
-    h1: 'IPTV not working? Match the symptom, then fix it',
-    lead: 'When IPTV is not working, the symptom tells you where to look. The table below maps the common symptoms to their likely cause and a fix you can try in a few minutes, and the second half tells you what to send us on WhatsApp when the fix does not hold. Support is open 24/7.',
+    h1: 'IPTV not working? Find what the screen shows and follow the fix',
+    lead: 'IPTV not working is rarely a mystery: the symptom tells you where to look. The table below maps the common symptoms to their likely cause and a fix you can try in a few minutes, and the second half tells you what to send us on WhatsApp when the fix does not hold. Support is open 24/7.',
     crumbs: [{ label: 'Home', href: '/' }, { label: 'Support', href: '/support/' }],
     sections: [
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'Symptom, cause and fix' },
+          { t: 'h2', x: 'IPTV not working: symptom, cause and fix' },
           {
             t: 'table',
             caption: 'The common faults, in the order they usually happen',
@@ -259,7 +259,7 @@ export const pages = {
               ['Black screen after login', 'The player has not finished loading, or the stream address is wrong', 'Wait two minutes, then open a different channel. If all are black, reinstall the player and re-enter the login.'],
               ['Login failed or invalid credentials', 'A typo in the server URL, the username or the password', 'Retype all three by hand. Match capital letters and remove spaces at the ends. Check [wrong login type](/xtream-codes-vs-m3u/) if the player has Xtream and M3U options.'],
               ['Playlist loads but is empty', 'First load not finished, or the wrong tab is open', 'Open the Live TV tab, refresh the playlist in the player settings, restart the app.'],
-              ['Stalls only in the evening', 'Busy network at home or in the street', 'Run the cable test in [why evenings are slower](/blog/iptv-buffering-at-night/).'],
+              ['Stalls only in the evening', 'Busy network at home or in the street', 'Run the cable test in [why IPTV buffering at night happens](/blog/iptv-buffering-at-night/).'],
               ['No TV guide', 'The guide is still downloading, or the player has no guide address', 'Refresh the guide from the player settings; give the first load a few minutes.'],
               ['One channel is dead, the rest play', 'A fault on that channel', 'Report the channel name and the time to us. Other channels in the same group are the interim workaround.'],
               ['App will not install on Fire TV', 'Not enough storage, or unknown apps not allowed', 'Follow [Fire TV fixes in detail](/setup/iptv-firestick/) for the storage and the unknown apps switch.'],
@@ -303,19 +303,19 @@ export const pages = {
         ],
       },
     ],
-    cta: { title: 'Send us the details', text: 'A photo of the error, the device name and the time are enough to start.', waText: 'Hello Sofa TV, my IPTV is not working. Device: ; what I see: ; since: ', waLabel: 'Message support', href: '/free-trial/', hrefLabel: 'test a fresh trial login' },
+    cta: { title: 'Send us the details', text: 'For IPTV not working on one screen or on all of them, a photo of the error, the device name and the time are enough to start.', waText: 'Hello Sofa TV, my IPTV is not working. Device: ; what I see: ; since: ', waLabel: 'Message support', href: '/free-trial/', hrefLabel: 'test a fresh trial login' },
   },
 
   'free-trial': {
     meta: 'freeTrial',
-    h1: 'Ask for an IPTV free trial on WhatsApp',
+    h1: 'Want an IPTV free trial? One WhatsApp message gets you a login',
     lead: 'An IPTV free trial lets you test the service on your own screen before you pay. You ask on WhatsApp, tell us your device, and we send a login. Whether a trial is available, and for how long, is confirmed in that chat. This page tells you what to send, and what to check in the first hour so the trial answers your real questions.',
     crumbs: [{ label: 'Home', href: '/' }, { label: 'Free trial', href: '/free-trial/' }],
     sections: [
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'How to ask' },
+          { t: 'h2', x: 'How to ask for an IPTV free trial' },
           { t: 'ol', items: [
             'Tap the WhatsApp button below. A message with your question is prepared for you.',
             'Add your device and model, for example a Fire TV Stick 4K or an LG webOS TV, and your country.',
@@ -330,29 +330,29 @@ export const pages = {
             'Start a film from the on-demand library and a series from its first episode.',
             'Open the TV guide and scroll one day ahead.',
             'If you will use more than one screen, start a second device and play both together.',
-            'Run it on your busiest evening if the trial lasts long enough, as the [busiest evening check](/blog/iptv-buffering-at-night/) describes.',
+            'Run it on your busiest evening if the trial lasts long enough, as the [IPTV buffering at night test](/blog/iptv-buffering-at-night/) describes.',
           ] },
           { t: 'note', x: 'A smooth trial tells you about the lineup and your device, not about every future evening. That is why plans come with a 5-day refund window for technical problems that stay unresolved.' },
           { t: 'h2', x: 'After the trial' },
-          { t: 'p', x: 'If it fits, pick the plan length and the number of screens on the [plan page after the trial](/pricing/). If it does not, tell us what failed; the cause is often the device or the Wi-Fi, which we can help with. For the kind of channels you will test, the [lineup you will test](/channels/) page explains the six groups, and the [people behind the trial](/about/) are the same support team you will talk to later.' },
-          { t: 'p', x: 'If the trial login will not work on your device, open the [trial app login help](/support/) before you write to us.' },
-          { t: 'p', x: 'Before you ask, see whether your device is on the [device check list](/devices/).' },
+          { t: 'p', x: 'If it fits, pick the plan length and the number of screens on the [IPTV subscription plans after the trial](/pricing/). If it does not, tell us what failed; the cause is often the device or the Wi-Fi, which we can help with. For the kind of channels you will test, the [lineup you will test](/channels/) page explains the six groups, and the [people behind the trial](/about/) are the same support team you will talk to later.' },
+          { t: 'p', x: 'If the trial login will not work on your device, open the [fixes for IPTV not working](/support/) before you write to us.' },
+          { t: 'p', x: 'Before you ask, see whether your device is on the [IPTV supported devices check list](/devices/).' },
         ],
       },
     ],
-    cta: { title: 'Ask for your free trial now', text: 'One message with your device name is enough to start.', waText: wa_trial_text(), waLabel: 'Try it free on WhatsApp first', href: '/pricing/', hrefLabel: 'see the plans first' },
+    cta: { title: 'Ask for your free trial now', text: 'One message with your device name is enough to start your IPTV free trial.', waText: wa_trial_text(), waLabel: 'Try it free on WhatsApp first', href: '/pricing/', hrefLabel: 'see the plans first' },
   },
 
   reseller: {
     meta: 'reseller',
-    h1: 'IPTV reseller program: credits you sell on to your own clients',
+    h1: 'Join the IPTV reseller program and sell monthly credits to your clients',
     lead: 'The Sofa TV IPTV reseller program works with credit packages. You buy credits, and each credit gives one client one month on one connection. Packages run from 120 credits to 600 credits, priced $399 to $1,999. This page shows how to count credits for a real client and what the margin looks like against our own retail prices.',
     crumbs: [{ label: 'Home', href: '/' }, { label: 'Reseller', href: '/reseller/' }],
     sections: [
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'How credits work' },
+          { t: 'h2', x: 'How the IPTV reseller program credits work' },
           { t: 'p', x: 'One credit is one month on one connection. A client who wants 12 months on one screen uses 12 credits. A client who wants 12 months on two screens uses 24. Credits are bought in packages, and you decide the price you charge your own clients.' },
           {
             t: 'table',
@@ -377,24 +377,24 @@ export const pages = {
               ['Margin before your time', 'Selling price minus cost', 'Your figure minus $39.96'],
             ],
           },
-          { t: 'p', x: 'For comparison, our own retail price is $69 for 12 months on one screen, shown on the [Sofa TV retail prices](/pricing/) page, so your clients will see that number if they look. Decide your price with that in mind.' },
+          { t: 'p', x: 'For comparison, our own retail price is $69 for 12 months on one screen, shown on the [Sofa TV IPTV subscription plans](/pricing/) page, so your clients will see that number if they look. Decide your price with that in mind.' },
           { t: 'h2', x: 'What a client needs from you' },
           { t: 'ul', items: [
             'The device and setup help: send them the [setup guides](/setup/) for their device.',
-            'A clear number of screens: [what connections mean for clients](/blog/how-many-iptv-connections/) explains it in plain language.',
+            'A clear number of screens: [how many IPTV connections a client needs](/blog/how-many-iptv-connections/) explains it in plain language.',
             'A first contact for faults: you handle the first answer, and we back you up on WhatsApp.',
           ] },
           { t: 'h2', x: 'How to start' },
-          { t: 'p', x: 'Message us with the package size you want. We confirm the price and the way credits reach you. If you want to see the retail product first, start at the [Sofa TV home page](/), and if you want to know who you are dealing with, read about [the team you will work with](/about/).' },
+          { t: 'p', x: 'Message us with the package size you want. We confirm the price and the way credits reach you. If you want to see the retail product first, start at the [Sofa TV family IPTV subscription](/), and if you want to know who you are dealing with, read about [the team you will work with](/about/).' },
         ],
       },
     ],
-    cta: { title: 'Talk about a credit package', text: 'Tell us how many clients you expect and we suggest a package size.', waText: 'Hello Sofa TV, I am interested in the reseller credit packages: ', waLabel: 'Ask about credits', href: '/pricing/', hrefLabel: 'compare retail prices' },
+    cta: { title: 'Talk about a credit package', text: 'Tell us how many clients you expect and we suggest a package size for your IPTV reseller program.', waText: 'Hello Sofa TV, I am interested in the reseller credit packages: ', waLabel: 'Ask about credits', href: '/pricing/', hrefLabel: 'compare retail prices' },
   },
 
   faq: {
     meta: 'faq',
-    h1: 'IPTV FAQ: straight answers before you subscribe',
+    h1: 'IPTV FAQ: what a household asks before joining Sofa TV',
     lead: 'This IPTV FAQ answers the questions we hear most before someone subscribes: price, the trial, how many screens a plan covers, refunds, devices and logins. Each answer is short and true to how the service works today. If yours is not here, ask on WhatsApp.',
     crumbs: [{ label: 'Home', href: '/' }, { label: 'FAQ', href: '/faq/' }],
     faq: true,
@@ -402,24 +402,25 @@ export const pages = {
       {
         narrow: false,
         blocks: [
+          { t: 'h2', x: 'IPTV FAQ: price, trial, screens, devices and refunds' },
           { t: 'faq', items: [
-            { q: 'How much does a Sofa TV subscription cost?', a: 'On one screen the plans are $35 (3 months), $49 (6 months) and $69 (12 months). Add a second screen and they become $63, $88.20 and $124.20, or a third and they reach $105, $147 and $207. The cheapest month is $5.75, on 12 months with one screen. See [every plan side by side](/pricing/).' },
-            { q: 'Can I try it before I pay?', a: 'Yes. A free trial is available on request through WhatsApp. Send your device and country and we reply with a login. See [how the free trial works](/free-trial/).' },
-            { q: 'How many screens can I watch on at once?', a: 'The plan decides: 1, 2 or 3 screens at the same moment. You count the screens playing together, not the devices you own. The reasoning is in [how many connections a home needs](/blog/how-many-iptv-connections/).' },
-            { q: 'How many channels and movies are there?', a: 'More than 40,000 live channels and more than 200,000 movies and series on demand, in 4K and Full HD where the channel provides them. The [channel categories](/channels/) page explains how they are grouped.' },
-            { q: 'Which devices work?', a: 'Fire TV, Android TV and Google TV, Samsung and LG smart TVs, Apple TV, MAG boxes, iPhone, iPad, Android phones and tablets, Windows and Mac. App availability depends on model and region. The [device compatibility table](/devices/) lists the login for each.' },
+            { q: 'How much does a Sofa TV subscription cost?', a: 'On one screen the plans are $35 (3 months), $49 (6 months) and $69 (12 months). Add a second screen and they become $63, $88.20 and $124.20, or a third and they reach $105, $147 and $207. The cheapest month is $5.75, on 12 months with one screen. See [every IPTV subscription plan side by side](/pricing/).' },
+            { q: 'Can I try it before I pay?', a: 'Yes. A free trial is available on request through WhatsApp. Send your device and country and we reply with a login. See [how the IPTV free trial works](/free-trial/).' },
+            { q: 'How many screens can I watch on at once?', a: 'The plan decides: 1, 2 or 3 screens at the same moment. You count the screens playing together, not the devices you own. The reasoning is in [how many IPTV connections a home needs](/blog/how-many-iptv-connections/).' },
+            { q: 'How many channels and movies are there?', a: 'More than 40,000 live channels and more than 200,000 movies and series on demand, in 4K and Full HD where the channel provides them. The [IPTV channel list grouped by category](/channels/) explains how they are grouped.' },
+            { q: 'Which devices work?', a: 'Fire TV, Android TV and Google TV, Samsung and LG smart TVs, Apple TV, MAG boxes, iPhone, iPad, Android phones and tablets, Windows and Mac. App availability depends on model and region. The [IPTV supported devices table](/devices/) lists the login for each.' },
             { q: 'Do I need a special box?', a: 'No. A device with a player app is enough. A television with no app store can use a Firestick or an Android box on its HDMI port.' },
-            { q: 'What is the difference between Xtream Codes and M3U?', a: 'Xtream Codes is a server URL with a username and password that the app uses to build lists and a guide. M3U is a single playlist link. The [Xtream versus M3U table](/xtream-codes-vs-m3u/) says which one each kind of device prefers.' },
+            { q: 'What is the difference between Xtream Codes and M3U?', a: 'Xtream Codes is a server URL with a username and password that the app uses to build lists and a guide. M3U is a single playlist link. The [Xtream Codes vs M3U table](/xtream-codes-vs-m3u/) says which one each kind of device prefers.' },
             { q: 'What is the refund policy?', a: 'A 5-day refund window covers technical problems that we cannot resolve. Details are on the [refund policy](/refund/) page.' },
             { q: 'Is it written Sofa TV, SofaTV or Sofa IPTV?', a: 'We write Sofa TV. Many people type SofaTV or Sofa IPTV when they search, and all of those lead to this site, sofatv.shop.' },
             { q: 'Which regions do you serve?', a: 'USA, Canada and Europe. If you live elsewhere, ask first on WhatsApp.' },
-            { q: 'Can I sell Sofa TV to my own clients?', a: 'Yes, through credit packages. One credit is one month on one connection. See the [reseller credit packages](/reseller/).' },
+            { q: 'Can I sell Sofa TV to my own clients?', a: 'Yes, through credit packages. One credit is one month on one connection. See the [IPTV reseller program credit packages](/reseller/).' },
             { q: 'How do I contact support?', a: 'On WhatsApp, 24 hours a day. The [contact page](/contact/) lists what to include so the first reply solves the problem.' },
           ] },
         ],
       },
     ],
-    cta: { title: 'Your question is not here?', text: 'Ask on WhatsApp and a person answers, around the clock.', waText: 'Hello Sofa TV, I have a question about your IPTV plans: ', waLabel: 'Ask a question', href: '/about/', hrefLabel: 'about the support team' },
+    cta: { title: 'Your question is not here?', text: 'If this IPTV FAQ does not cover it, ask on WhatsApp and a person answers, around the clock.', waText: 'Hello Sofa TV, I have a question about your IPTV plans: ', waLabel: 'Ask a question', href: '/about/', hrefLabel: 'about the support team' },
   },
 
   about: {
@@ -432,7 +433,7 @@ export const pages = {
         narrow: true,
         blocks: [
           { t: 'h2', x: 'What we sell' },
-          { t: 'p', x: 'A subscription with 40,000+ live channels, 200,000+ movies and series, 4K and Full HD streams, a TV guide, and Xtream Codes and M3U logins. You pick the plan length (3, 6 or 12 months) and the number of screens (1, 2 or 3). The page that sets this out is the [plans we sell](/pricing/), and [what is included](/features/) lists the features line by line.' },
+          { t: 'p', x: 'A subscription with 40,000+ live channels, 200,000+ movies and series, 4K and Full HD streams, a TV guide, and Xtream Codes and M3U logins. You pick the plan length (3, 6 or 12 months) and the number of screens (1, 2 or 3). The page that sets this out is the [IPTV subscription plans we sell](/pricing/), and the [IPTV subscription features included](/features/) list each one line by line.' },
           { t: 'h2', x: 'How support works' },
           { t: 'p', x: 'Support runs on WhatsApp, 24 hours a day. There is no ticket queue to join: you send a message with your device and what you see, and a support team member replies. The articles on this site are written by that same team, which is why they are signed as the Support team and not by an individual.' },
           { t: 'h2', x: 'The name' },
@@ -444,7 +445,7 @@ export const pages = {
             'We do not display a phone number on the site. Every contact goes through WhatsApp links.',
           ] },
           { t: 'h2', x: 'Where to go next' },
-          { t: 'p', x: 'Start at the [Sofa TV home page](/), ask for a [trial login](/free-trial/) or, if you want to sell the service to your own clients, see the [reseller option](/reseller/).' },
+          { t: 'p', x: 'Start with the [family IPTV subscription for the whole home](/), ask for an [IPTV free trial login](/free-trial/) or, if you want to sell the service to your own clients, see the [IPTV reseller program option](/reseller/).' },
         ],
       },
     ],
@@ -453,7 +454,7 @@ export const pages = {
 
   contact: {
     meta: 'contact',
-    h1: 'Contact Sofa TV on WhatsApp',
+    h1: 'Message the Sofa TV support team, day or night',
     lead: 'The fastest way to reach Sofa TV is a WhatsApp message, at any hour of the day. We do not run a phone line or a ticket form. This page shows what to put in the first message for each topic, so that the first reply is the useful one.',
     crumbs: [{ label: 'Home', href: '/' }, { label: 'Contact', href: '/contact/' }],
     sections: [
@@ -473,7 +474,7 @@ export const pages = {
               ['Reseller credits', 'Package size and expected clients', 'We confirm price and delivery of credits'],
             ],
           },
-          { t: 'p', x: 'Pick a ready-made message with the button below; edit it before you send. The [IPTV setup guide](/setup/) answers installation questions faster than a chat, and the [fix table](/support/) is the quickest route for a fault.' },
+          { t: 'p', x: 'Pick a ready-made message with the button below; edit it before you send. The [IPTV setup guide for every device](/setup/) answers installation questions faster than a chat, and the [fix table for IPTV not working](/support/) is the quickest route for a fault.' },
           { t: 'h2', x: 'Hours' },
           { t: 'p', x: 'Support is open 24/7. Replies are not instant at 3 am, but a message waits for a person and is not answered by a form.' },
         ],
@@ -491,7 +492,7 @@ export const pages = {
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'The two logins side by side' },
+          { t: 'h2', x: 'Xtream Codes vs M3U: the two logins side by side' },
           {
             t: 'table',
             caption: 'Xtream Codes against M3U',
@@ -533,7 +534,7 @@ export const pages = {
         ],
       },
     ],
-    cta: { title: 'Not sure which login fits your player?', text: 'Name the app on WhatsApp and we tell you which login to use.', waText: 'Hello Sofa TV, which login should I use with this app: ', waLabel: 'Ask which login', href: '/devices/', hrefLabel: 'see all devices' },
+    cta: { title: 'Not sure which login fits your player?', text: 'Name the app on WhatsApp and we settle Xtream Codes vs M3U for you.', waText: 'Hello Sofa TV, which login should I use with this app: ', waLabel: 'Ask which login', href: '/devices/', hrefLabel: 'see all devices' },
   },
 
   terms: {

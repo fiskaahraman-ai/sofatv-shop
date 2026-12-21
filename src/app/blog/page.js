@@ -28,7 +28,7 @@ export default function BlogIndex() {
       <JsonLd data={data} />
       <PageHead
         crumbs={crumbs}
-        h1="IPTV guides from the Sofa TV support team"
+        h1="IPTV guides written for busy households, by our support team"
         lead="These IPTV guides answer the three questions our support team hears most: why streams stall in the evening, what IPTV costs next to cable, and how many connections a home needs. Each guide has a table you can use with your own numbers."
       />
       <Section>
@@ -48,8 +48,8 @@ export default function BlogIndex() {
         </div>
       </Section>
       <CtaBand
-        title="Have a question the guides do not answer?"
-        text="Ask on WhatsApp, or read the setup steps for your device."
+        title="Have a question the IPTV guides do not answer?"
+        text="Ask on WhatsApp, or pair these IPTV guides with the setup steps for your device."
         waText="Hello Sofa TV, I have a question: "
         waLabel="Ask the support team"
         href="/setup/"

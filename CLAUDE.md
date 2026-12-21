@@ -57,3 +57,9 @@
 - **CTA style:** Warm and helpful: "Pick your household's plan", "Try it free on WhatsApp first"; one primary CTA per section
 - **Snippet flavour:** Household + price-led ("Family IPTV Subscription … from $5.75/mo", "for 1 to 3 screens")
 - **Visual mood:** Cosy warm: cream, terracotta, olive, Fraunces + Manrope, family-on-the-sofa photo
+
+## Dec 21 2026 focus keyword fix
+- Title pattern: focus keyword first + household hook + " | Sofa TV" last. All indexable titles, many H1s and metas rewritten; `updated` set to 2026-12-21 (site.js, meta, guides, posts); guide pages now show their own `updated` date.
+- /channels/ focus keyword is now "iptv channel list" (see keyword-map.md).
+- Guides carry a `kw` field used in their H2 and CTA; posts carry `ctaText` with their keyword. Link-text maps in pages.js use "IPTV setup ..." variants.
+- Rule: a number in a title, H1 or meta must be stated in the page body. BEFORE-AFTER.md lists old and new titles and H1s. Not committed or pushed.

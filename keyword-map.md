@@ -6,7 +6,7 @@ Angle: one IPTV subscription for a whole household (living room, several screens
 |---|---|---|---|---|
 | / | family iptv subscription | best iptv subscription, iptv subscription usa, iptv subscription canada, iptv provider, 4k iptv, 40,000 channels | buy | no result is built for a household; three different channel counts for one brand (sofaiptv.org/.net, ourcodeworld) |
 | /pricing/ | iptv subscription plans | iptv subscription price, iptv 12 month plan, iptv 3 months, iptv 1 2 3 screens, iptv refund | buy | contradictory prices and device limits (sofaiptv.org "one device at a time" vs 1-4 devices); no per-month maths |
-| /channels/ | iptv channels usa canada | iptv live sports channels, iptv vod movies series, iptv epg, 4k iptv channels, iptv europe channels | compare | no seller shows a category breakdown, only counts |
+| /channels/ | iptv channel list | iptv channels usa canada, iptv live sports channels, iptv vod movies series, iptv epg, 4k iptv channels, iptv europe channels | compare | no seller shows a category breakdown, only counts |
 | /features/ | iptv subscription features | iptv epg, 4k fhd iptv, vod library, xtream codes and m3u logins, iptv uptime | learn | sofaiptv.org/.net list features as repeated generic blocks; "Lifetime updates" etc. undefined |
 | /devices/ | iptv supported devices | smart tv iptv, firestick iptv, mag box iptv, iphone iptv, iptv compatibility | compare | sofaiptv.org "Support All Devices" overclaims while its own guide says app availability varies; no compatibility table |
 | /setup/ | iptv setup guide | how to install iptv, iptv player app, what you need for iptv, iptv on smart tv, iptv login details | set up | softwaretestinghelp "How to Use IPTV" is 6 generic steps; no device chooser |
@@ -50,7 +50,11 @@ Angle: one IPTV subscription for a whole household (living room, several screens
 2. /blog/iptv-vs-cable-cost/: a fill-in worksheet of the reader's own cable bill lines, then Sofa TV's real prices ($35 / 3 months, $49 / 6, $69 / 12, about $5.75 a month on 12 months). Wins because rivals use unsourced ranges and inconsistent tables; ours invents no cable average and notes Canadian tax.
 3. /blog/how-many-iptv-connections/: what a "screen" or connection means, who watches at once in a typical home (scenarios, no invented stats), 1 vs 2 vs 3 screens ($69 / $124.20 / $207 on 12 months). Wins because the same-name sellers contradict themselves on exactly this point.
 
-## Home title and brand (owner, Dec 18 2026)
-- Title: Sofa TV and Sofa IPTV: Family IPTV Subscription in 4K
-- H1: Sofa TV and Sofa IPTV: a family IPTV subscription for every screen at home; the first H2 is "Sofa IPTV plans: one, two or three screens, the same lineup".
-- Meta: Sofa TV is a family IPTV subscription, found online as Sofa IPTV: 40,000+ channels, 200,000+ VOD in 4K, a free trial and 24/7 WhatsApp help.
+## Home title and brand (updated Dec 21 2026, FOCUS-KEYWORD-RULES.md and MARKETING-DNA.md section 6 title pattern)
+- Title pattern of this site: focus keyword first + household hook + " | Sofa TV" at the end.
+- Title: Family IPTV Subscription for Every Screen at Home | Sofa TV
+- H1: Sofa TV is one family IPTV subscription for the sofa, the bedroom and every phone; the first H2 is "Sofa IPTV family subscription plans: one, two or three screens".
+- Meta: Sofa TV, the best family IPTV subscription for 1 to 3 screens from $5.75 a month: 40,000+ channels, 200,000+ VOD in 4K. Try it free on WhatsApp first.
+
+## Focus keyword change (Dec 21 2026)
+- /channels/: "iptv channels usa canada" became "iptv channel list". The old phrase cannot be written as a normal sentence (the check wants the exact words in the title, H1 and first sentence); "iptv channel list" has the same intent (what is in the lineup), reads naturally, and the old phrase is kept as a secondary keyword.

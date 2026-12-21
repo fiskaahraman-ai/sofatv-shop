@@ -1,0 +1,53 @@
+# Before / after, Dec 21 2026 focus keyword and title fix (sofatv.shop)
+
+Title pattern of this site: focus keyword first + household hook + " | Sofa TV" at the end. Nothing is committed or pushed.
+
+| Page | Focus keyword | Title before | Title after | H1 before | H1 after |
+|---|---|---|---|---|---|
+| / | family iptv subscription | Sofa TV \| Family IPTV Subscription in 4K from $5.75/mo | Family IPTV Subscription for Every Screen at Home \| Sofa TV | A family IPTV subscription for every screen at home: Sofa TV | Sofa TV is one family IPTV subscription for the living room, the bedroom and every phone |
+| /pricing/ | iptv subscription plans | Sofa TV \| IPTV Subscription Plans from $35 for 3 Months | IPTV Subscription Plans Sized to Your Household \| Sofa TV | IPTV subscription plans for one, two or three screens | IPTV subscription plans, priced by the screens your household uses |
+| /channels/ | iptv channel list (was: iptv channels usa canada) | Sofa TV \| IPTV Channels for USA and Canada, 6 Categories | IPTV Channel List: What the Whole Family Can Watch \| Sofa TV | IPTV channels for USA and Canada, in six categories | The IPTV channel list: six groups the whole family can browse |
+| /features/ | iptv subscription features | Sofa TV \| IPTV Subscription Features, Every Plan | IPTV Subscription Features Every Household Gets \| Sofa TV | IPTV subscription features: what every Sofa TV plan includes | IPTV subscription features: what a household gets on every Sofa TV plan |
+| /devices/ | iptv supported devices | Sofa TV \| IPTV Supported Devices: Firestick to Mac | IPTV Supported Devices in Every Room of the House \| Sofa TV | IPTV supported devices: check your TV or box before you pay | IPTV supported devices: check your TV or box before you pay |
+| /setup/ | iptv setup guide | Sofa TV \| IPTV Setup Guide for Ten Devices, Step by Step | IPTV Setup Guide for Every TV in the House \| Sofa TV | IPTV setup guide for every device in the house | IPTV setup guide: pick the device, then follow its steps |
+| /setup/iptv-firestick/ | iptv firestick setup | Sofa TV \| IPTV Firestick Setup With Downloader, Step by Step | IPTV Firestick Setup for the Living-Room TV \| Sofa TV | IPTV Firestick setup with Downloader, step by step | IPTV Firestick setup for the living-room TV in about fifteen minutes |
+| /setup/iptv-android-tv/ | iptv android tv setup | Sofa TV \| IPTV Android TV Setup for Google TV and Shield | IPTV Android TV Setup for the Family Room \| Sofa TV | IPTV Android TV setup for Google TV, Shield and TV boxes | IPTV Android TV setup for the family room: Google TV, Shield and boxes |
+| /setup/iptv-samsung-tv/ | iptv samsung tv setup | Sofa TV \| IPTV Samsung TV Setup on Tizen, Step by Step | IPTV Samsung TV Setup in Fifteen Minutes on Tizen \| Sofa TV | IPTV Samsung TV setup on Tizen, step by step | IPTV Samsung TV setup on Tizen, step by step |
+| /setup/iptv-lg-tv/ | iptv lg tv setup | Sofa TV \| IPTV LG TV Setup With webOS, Step by Step | IPTV LG TV Setup on webOS, One Evening Is Enough \| Sofa TV | IPTV LG TV setup on webOS, step by step | IPTV LG TV setup on webOS, step by step |
+| /setup/iptv-apple-tv/ | iptv apple tv setup | Sofa TV \| IPTV Apple TV Setup on tvOS, Step by Step | IPTV Apple TV Setup: Let Your iPhone Do the Typing \| Sofa TV | IPTV Apple TV setup in the App Store, step by step | IPTV Apple TV setup in the App Store, step by step |
+| /setup/iptv-mag-box/ | iptv mag box setup | Sofa TV \| IPTV MAG Box Setup With Portal URL and MAC Address | IPTV MAG Box Setup: Send the MAC, Add the Portal \| Sofa TV | IPTV MAG box setup with a portal URL | IPTV MAG box setup in ten minutes, with one message to support |
+| /setup/iptv-iphone/ | iptv iphone setup | Sofa TV \| IPTV iPhone Setup: iPhone and iPad, Step by Step | IPTV iPhone Setup, Then AirPlay to the Family TV \| Sofa TV | IPTV iPhone setup for iPhone and iPad, step by step | IPTV iPhone setup for iPhone and iPad, step by step |
+| /setup/iptv-android-phone/ | iptv android phone setup | Sofa TV \| IPTV Android Phone Setup for Phones and Tablets | IPTV Android Phone Setup for a Family Tablet \| Sofa TV | IPTV Android phone setup for phones and tablets | IPTV Android phone setup for the family tablet and every phone |
+| /setup/iptv-windows-pc/ | iptv windows pc setup | Sofa TV \| IPTV Windows PC Setup With VLC and Desktop Players | IPTV Windows PC Setup With VLC for the Home Office \| Sofa TV | IPTV Windows PC setup with VLC, step by step | IPTV Windows PC setup with VLC, step by step |
+| /setup/iptv-mac/ | iptv mac setup | Sofa TV \| IPTV Mac Setup With VLC, Step by Step on macOS | IPTV Mac Setup With VLC for the Spare Screen \| Sofa TV | IPTV Mac setup with VLC, step by step | IPTV Mac setup with VLC, step by step |
+| /support/ | iptv not working | Sofa TV \| IPTV Not Working? Fix Black Screens and Logins | IPTV Not Working? Fix It Before Movie Night Ends \| Sofa TV | IPTV not working? Match the symptom, then fix it | IPTV not working? Find what the screen shows and follow the fix |
+| /free-trial/ | iptv free trial | Sofa TV \| IPTV Free Trial: Ask on WhatsApp, Test First | IPTV Free Trial: Try It in Your Own Living Room \| Sofa TV | Ask for an IPTV free trial on WhatsApp | Want an IPTV free trial? One WhatsApp message gets you a login |
+| /reseller/ | iptv reseller program | Sofa TV \| IPTV Reseller Program, Credit Packs to $1,999 | IPTV Reseller Program: One Credit Is One Month \| Sofa TV | IPTV reseller program: credits you sell on to your own clients | Join the IPTV reseller program and sell monthly credits to your clients |
+| /about/ | (none) | Sofa TV \| Who We Are and How Our Support Works | Who Answers When You Message Us: Our Support Team \| Sofa TV | About Sofa TV | About Sofa TV |
+| /contact/ | (none) | Sofa TV \| Contact Support on WhatsApp, 24/7 Replies | Message Us on WhatsApp, Any Hour of the Day \| Sofa TV | Contact Sofa TV on WhatsApp | Message the Sofa TV support team, day or night |
+| /faq/ | iptv faq | Sofa TV \| IPTV FAQ: Plans, Trials, Screens and Setup | IPTV FAQ: Answers for a Household Before You Join \| Sofa TV | IPTV FAQ: straight answers before you subscribe | IPTV FAQ: what a household asks before joining Sofa TV |
+| /blog/ | iptv guides | Sofa TV \| IPTV Guides on Buffering, Cost and Screens | IPTV Guides for Busy Households and Their Screens \| Sofa TV | IPTV guides from the Sofa TV support team | IPTV guides written for busy households, by our support team |
+| /xtream-codes-vs-m3u/ | xtream codes vs m3u | Sofa TV \| Xtream Codes vs M3U: Which Login to Use | Xtream Codes vs M3U: Which Login Fits Each TV \| Sofa TV | Xtream Codes vs M3U: which login should you use? | Xtream Codes vs M3U: which login should you use? |
+| /blog/iptv-buffering-at-night/ | iptv buffering at night | Sofa TV \| Why IPTV Buffering at Night Happens, and a Test | IPTV Buffering at Night: Why Evening Streams Stall \| Sofa TV | IPTV buffering at night: why a stream that works at noon stalls at 8 pm | IPTV buffering at night: why a stream that works at noon stalls at 8 pm |
+| /blog/iptv-vs-cable-cost/ | iptv vs cable cost | Sofa TV \| IPTV vs Cable Cost, Worked Out Per Month | IPTV vs Cable Cost: Your Family Bill Worked Out \| Sofa TV | IPTV vs cable cost: work out your own bill, then compare it per month | IPTV vs cable cost: work out your own bill, then compare it per month |
+| /blog/how-many-iptv-connections/ | how many iptv connections | Sofa TV \| How Many IPTV Connections Does a Home Need? | How Many IPTV Connections Does Your Home Need? \| Sofa TV | How many IPTV connections does a home need? Count the screens, not the TVs | How many IPTV connections does a home need? Count the screens, not the TVs |
+
+## Metas that changed (new text; the old one is the runner-up in snippets.md)
+
+- /pricing/: Sofa TV prices its IPTV subscription plans per screen: $35, $49 or $69 for 3, 6 or 12 months on one screen, from $5.75 a month, with a 5-day refund window.
+- /channels/: Sofa TV sorts its IPTV channel list into sports, movies, series, kids, news and international: 40,000+ live channels and 200,000+ VOD in 4K, with a TV guide.
+- /features/: Sofa TV lists the IPTV subscription features each household gets on every plan: 40,000+ channels, 200,000+ VOD, 4K, a TV guide and two login types.
+- /devices/: Sofa TV answers whether your TV is on the list with a table of IPTV supported devices, from Firestick to Mac, plus the login type and guide for each.
+- /free-trial/: Sofa TV sends a login for an IPTV free trial after one WhatsApp message, so the family can test live channels and on-demand films in 4K before paying.
+- /reseller/: Sofa TV resellers buy credits in packs from $399 to $1,999 and sell them on, one credit per month per connection. Join the IPTV reseller program on WhatsApp.
+- /support/: Sofa TV: IPTV not working tonight? Match a black screen, login error or empty playlist to a fix in one table, then message support on WhatsApp, open 24/7.
+- /about/: Sofa TV is run by a support team that answers on WhatsApp at any hour. See what we sell to households in the USA, Canada and Europe and what we leave out.
+- /contact/: Sofa TV answers on WhatsApp at any hour. Tell us your device, country and what you see, and the first reply can already solve it. No phone line or form.
+- /setup/iptv-firestick/: Sofa TV walks through IPTV Firestick setup on the living-room TV: install Downloader, allow unknown apps, add a player and your login, with a fix per step.
+- /setup/iptv-android-tv/: Sofa TV, IPTV Android TV setup in four steps: a player from Google Play, your login, the first load and the TV guide, plus fixes for Google TV and Shield.
+- /setup/iptv-lg-tv/: Sofa TV, IPTV LG TV setup on webOS from the Content Store to the first channel: pick a player that lists your model, add the login and refresh a blank list.
+- /setup/iptv-apple-tv/: Sofa TV, IPTV Apple TV setup with tvOS: get a player from the App Store, type the login on your iPhone keyboard and check one live channel in the guide.
+- /setup/iptv-iphone/: Sofa TV, IPTV iPhone setup for phone and iPad: install a player, enter your Xtream login, then send the picture to the family TV over AirPlay in ten minutes.
+- /setup/iptv-mac/: Sofa TV, IPTV Mac setup in VLC: open your M3U link with File and Open Network, or use a macOS player with Xtream details, and fix an empty list in a minute.
+
+Focus keyword change: /channels/ "iptv channels usa canada" became "iptv channel list" (same intent, writable as a sentence; old phrase kept as a secondary keyword). Numbers in titles, H1s and metas were checked against the page body: the free-trial meta lost its channel counts because that page does not state them.

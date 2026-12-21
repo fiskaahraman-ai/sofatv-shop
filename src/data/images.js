@@ -19,7 +19,7 @@ export const images = [
 ];
 
 export const imageAlt = {
-  hall: 'A father and his son share popcorn on a grey sofa while watching TV',
+  hall: 'Father and son share popcorn on a sofa, watching a family IPTV subscription',
   'reel-1': 'Two people on a green sofa sharing a bowl of popcorn with a remote',
   'reel-2': 'An older couple smiling together on a grey sofa with the remote',
   'reel-3': 'A mother and two young children watching a tablet together on a sofa',

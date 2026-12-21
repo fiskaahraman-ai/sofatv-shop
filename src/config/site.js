@@ -7,7 +7,7 @@ export const site = {
   tagline: 'One IPTV subscription for every screen in the house',
   whatsapp: '212753936672', // used only inside wa.me links, never shown as text
   published: '2026-12-18',
-  updated: '2026-12-18',
+  updated: '2026-12-21',
   facts: {
     channels: '40,000+',
     vod: '200,000+',
